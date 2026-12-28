@@ -1,2 +1,1 @@
-Malaria is caused by Mosquito
-That must be serious.
+Finally, Batman has crushed the mosquito
